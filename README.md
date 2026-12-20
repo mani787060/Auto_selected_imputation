@@ -505,4 +505,4 @@ The key takeaway is that imputation should be selected according to the characte
 
 ---
 
-**If you find this project useful, consider giving the repository a star!**
+**If you find this project useful, consider giving the repository a star**
