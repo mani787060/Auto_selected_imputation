@@ -34,7 +34,7 @@ Automatic Imputation Selection is a rule-based preprocessing approach in which a
 
 In a typical dataset, numerical and categorical features may have different statistical properties.
 
-For example:
+For example:-
 
 | Feature Characteristics | Possible Imputation Strategy |
 |---|---|
